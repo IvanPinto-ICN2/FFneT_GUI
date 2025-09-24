@@ -14,5 +14,5 @@
 
 ### Assisted labelling
 <p align="center">
-<img alt="load_data_gui" src="gifs/lAssisted_labeling.gif"/>
+<img alt="load_data_gui" src="gifs/Assisted_labeling.gif"/>
 </p>
